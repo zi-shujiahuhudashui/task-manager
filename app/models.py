@@ -1,4 +1,5 @@
-from sqlalchemy import Column, String, Boolean, DateTime
+# 数据库模型
+from sqlalchemy import Column, String, Boolean, DateTime # DateTime规定“时间类型”
 from datetime import datetime
 from uuid import uuid4
 from .database import Base

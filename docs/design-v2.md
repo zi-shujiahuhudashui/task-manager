@@ -41,3 +41,18 @@
     "title": "买牛奶",
     "description": "去超市买两盒低脂的"
   }
+
+## 6.task-manager/
+├── .gitignore                  # 忽略 tasks.db, __pycache__, .idea 等
+├── README.md                   # 项目说明文档
+├── docs/                       # 文档目录
+│   ├── design-v1.md
+│   └── design-v2.md
+├── tests/                      # 测试目录（后续补充）
+│   └── ...
+└── app/                        # 核心应用包（v2 的重点）
+    ├── __init__.py             # 标记这是一个 Python 包
+    ├── database.py             # 数据库连接配置
+    ├── models.py               # ORM 数据库模型
+    ├── schemas.py              # Pydantic 数据校验
+    └── app.py                  # FastAPI 路由与接口
