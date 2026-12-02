@@ -21,3 +21,8 @@ class TaskResponse(BaseModel):
 
     # 告诉 Pydantic：允许从数据库的对象（ORM）中直接读取数据
     model_config = {"from_attributes": True} # attributes:属性，Pydantic 默认只认字典，这里允许pydentic读取除字典以外的数据
+
+class TaskUpdate(BaseModel):
+    title: Optional[str] = None
+    description: Optional[str] = None
+    completed: Optional[bool] = None
