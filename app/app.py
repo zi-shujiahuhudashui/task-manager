@@ -18,7 +18,7 @@ app = FastAPI(title="Task Manager API", version="2.0")
 
 # 依赖注入：每当有一个请求进来，创建一个“数据库秘书”，请求结束自动下班
 def get_db():
-    db = SessionLocal() # 这里后面为什么会有(),什么时候要有()，我记得SessionLocal是一个窗口，这里是实例化吗，这里为什么还要实例化？不是已经有SessionLocal=sessionmaker了吗
+    db = SessionLocal()
     try:
         yield db # 类似return,不同的是程序不会直接终止，处理完后会执行finally
     finally:
