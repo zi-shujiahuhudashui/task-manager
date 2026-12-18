@@ -1,4 +1,4 @@
-# Task Manager 设计文档
+# Task Manager v1.0设计文档
 
 ## 1. 需求（问题域）
 
