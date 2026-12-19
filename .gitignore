@@ -12,3 +12,4 @@ data/
 # 系统文件（Mac/Win都有）
 .DS_Store
 Thumbs.db
+tasks.ds
